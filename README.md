@@ -8,7 +8,25 @@ The [separate nnU-Net protocol](NNUNET_PROTOCOL.md) uses the same development pa
 
 The [N4 protocol](N4_PROTOCOL.md) fixes 50 epochs per fit across three development partitions and three initialisations. The [schedule](n4_plan.json) covers 54 main fits and nine paired U-Net controls. The three exposed images stay excluded and the remaining 197 internal test images stay sealed. [Training notebook](N4.ipynb) · [Plan and results checks](verify_n4.py) · [Development analysis](summarise_n4.py)
 
-This revision records the plan and analysis before N4 training. The results below are from the earlier five-epoch N3 experiment.
+All 54 main fits and nine matched U-Net controls completed 50 epochs each, for 551,250 optimiser updates. We compared the six main models by final-epoch validation Dice across all nine partition and seed combinations. **LR-ASPP MobileNetV3** had the highest observed mean (0.8671). Only LR-ASPP used an ImageNet-pretrained backbone. These results cannot isolate the effect of architecture.
+
+| Model | Rate | Dice | SD | IoU | P1 Dice | P2 Dice | P3 Dice |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| U-Net | 3e-05 | 0.7759 | 0.0172 | 0.6880 | 0.7808 | 0.7885 | 0.7583 |
+| LR-ASPP MobileNetV3 | 0.0003 | 0.8671 | 0.0138 | 0.7950 | 0.8680 | 0.8797 | 0.8536 |
+| UNeXt | 0.001 | 0.7359 | 0.0244 | 0.6464 | 0.7504 | 0.7424 | 0.7150 |
+| EGE-UNet | 0.001 | 0.6262 | 0.0269 | 0.5175 | 0.6539 | 0.6098 | 0.6149 |
+| PraNet | 0.0003 | 0.8045 | 0.0180 | 0.7272 | 0.8218 | 0.8006 | 0.7910 |
+| UltraLight VM-UNet | 0.001 | 0.6731 | 0.0310 | 0.5616 | 0.6891 | 0.6865 | 0.6436 |
+| U-Net (control) | 0.0003 | 0.7854 | 0.0224 | 0.6972 | 0.7867 | 0.8081 | 0.7614 |
+
+P1–P3 are development partitions. Each row averages nine fits. Each partition column averages three initialisations. SD is the sample standard deviation of nine final validation Dice scores. These scores come from overlapping development samples. Partition 1 also informed the N3 learning-rate search.
+
+The wider search changed only U-Net's rate. Its mean paired validation difference (wide minus restricted) was **-0.0095**. The wide rate led in 2 of nine comparisons, with 0 ties. The other five models have no additional control fits because the two searches chose identical rates.
+
+N4 kept the 197 common internal test images sealed and the three exposed examples excluded. It did not score FAR or measure deployment latency. The earlier N3 external estimates use different checkpoints. Do not attribute those estimates to N4.
+
+[Full N4 results](N4_RESULTS.md)
 
 **N3 · Kvasir-SEG learning-rate search and FAR-POLYP-SEG external validation**
 

@@ -18,6 +18,8 @@ Report the nine individual fits, means per partition and means over all nine. Re
 
 ## Reproduction
 
+The first submission stopped in the planner before any fit began. In v2.9.0 the planner uses the augmentation worker count as a PyTorch thread count, which must be positive. The revised notebook sets it to one during planning and restores zero for in-process training augmentation. The splits, seeds, scheduling and scoring remain unchanged. A submission with no completed fits now raises an error. Partial results remain recoverable and do not qualify as a completed benchmark.
+
 1. Run `python verify_nnunet.py` using Python 3.12 or later to check the public inputs. The [notebook](N4_nnUNet.ipynb) embeds its worker and downloads verified source data at runtime.
 2. Use a private Kaggle notebook with internet enabled and two T4 GPUs. Run all cells once. Keep all private outputs. If interrupted, retain completed fits and rerun only missing fits by setting PRIOR to the attached output directory. Each incomplete fit restarts with the specified seed. Preserve original private checkpoint directories across retries.
 3. Require a complete nine-record output and two successful worker exits. Check the SHA-256 of nnunet_results.json against NN7_COMPLETE. Place that file beside the verifier and run `python verify_nnunet.py --require-results`. A pass checks the reported records. It cannot inspect private checkpoint bytes or independently prove file access.

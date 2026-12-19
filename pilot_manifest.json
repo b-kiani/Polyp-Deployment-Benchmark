@@ -1,0 +1,182 @@
+{
+  "accelerator": "T4 x2 allocation, cuda:0 only",
+  "archive_sha256": "03b30e21d584e04facf49397a2576738fd626815771afbbf788f74a7153478f7",
+  "date": "2026-12-19",
+  "environment": {
+    "cuda": "13.0",
+    "cudnn": 92700,
+    "engine": "83141247ada92df63c4968de1e29d5c391cc48749242429b90165c51a0ecd171",
+    "packages": {
+      "causal-conv1d": "1.7.0",
+      "einops": "0.8.2",
+      "mamba-ssm": "2.3.2.post1",
+      "numpy": "2.1.3",
+      "pillow": "13.0.0",
+      "timm": "1.0.30",
+      "torch": "2.10.0+cu130",
+      "torchvision": "0.25.0+cu130",
+      "triton": "3.6.0"
+    },
+    "python": "3.13.16",
+    "subset": "7fde2e5ccb05dce2dfe46454bd400c840fe94766f101cfae29b2168e24cd3ae7"
+  },
+  "model_sources": {
+    "egeunet": {
+      "adapter_revision": "N2.1",
+      "commit": "f52ba30c6bf7d0ca479c2c9d4a3cbda999f49d3a",
+      "constructor": "EGEUNet",
+      "kwargs": {
+        "bridge": true,
+        "gt_ds": true,
+        "input_channels": 3,
+        "num_classes": 1
+      },
+      "licence": "Apache-2.0",
+      "name": "egeunet",
+      "objective": "primary raw logits only, no auxiliary loss",
+      "parameters": 53374,
+      "pretrained": false,
+      "repo": "https://github.com/JCruan519/EGE-UNet",
+      "scope": "shared recipe, random initialisation, no upstream checkpoint",
+      "source_sha256": {
+        "models/egeunet.py": "c9ae22ca5c6c13a74bb9f0b72958c35708e8b0853541f42e400df6c28ebfc310"
+      },
+      "versions": {
+        "einops": "0.8.2",
+        "timm": "1.0.30",
+        "torch": "2.10.0+cu130"
+      }
+    },
+    "lraspp_mobilenet_v3": {
+      "commit": "8ac84ee75afb1c327902156b5336f56ad63b7e2f",
+      "pretraining": "MobileNet_V3_Large_Weights.IMAGENET1K_V1",
+      "source": "torchvision",
+      "url": "https://download.pytorch.org/models/mobilenet_v3_large-8738ca79.pth",
+      "version": "0.25.0+cu130",
+      "weights_sha256": "8738ca797c879b547d18bbd15da5736ff2557b2036a9af72225393ca61759a04"
+    },
+    "pranet": {
+      "adapter_revision": "N2.1",
+      "commit": "95f12bd4e32ec954b5069654abae7de9473fd1f5",
+      "constructor": "PraNet",
+      "kwargs": {},
+      "licence": "research and education only, see README section 7",
+      "name": "pranet",
+      "objective": "primary raw logits only, no auxiliary loss",
+      "parameters": 32547319,
+      "pretrained": false,
+      "repo": "https://github.com/DengPingFan/PraNet",
+      "scope": "shared recipe, random initialisation, no upstream checkpoint",
+      "source_sha256": {
+        "lib/PraNet_Res2Net.py": "4bc0d9e9f799f0e85902631143030e2fa1e9f585672d449adb4e2e0757fd4c20",
+        "lib/Res2Net_v1b.py": "93ba17a7087d3f56f302cd0db2d249cfdcf3ed8b1244cd4efa5bc94baeffdcaa"
+      },
+      "variant": "random-init Res2Net with fourth lateral output, research/education only",
+      "versions": {
+        "torch": "2.10.0+cu130"
+      }
+    },
+    "ultralight_vm_unet": {
+      "adapter_revision": "N2.1",
+      "commit": "48640b9962a3732836d7224f25e448c50c4ef7d1",
+      "constructor": "UltraLight_VM_UNet",
+      "kernel_status": "see kernel_checks.json for selective scan evidence",
+      "kwargs": {
+        "input_channels": 3,
+        "num_classes": 1
+      },
+      "licence": "MIT",
+      "name": "ultralight_vm_unet",
+      "objective": "primary raw logits only, no auxiliary loss",
+      "parameters": 49457,
+      "pretrained": false,
+      "repo": "https://github.com/wurenkai/UltraLight-VM-UNet",
+      "scope": "shared recipe, random initialisation, no upstream checkpoint",
+      "source_sha256": {
+        "models/UltraLight_VM_UNet.py": "202a834955b08efd046b053e384a21431cf19d0b9422a81ae4356f895bcd0ea0"
+      },
+      "versions": {
+        "causal-conv1d": "1.7.0",
+        "mamba-ssm": "2.3.2.post1",
+        "timm": "1.0.30",
+        "torch": "2.10.0+cu130"
+      }
+    },
+    "unet_reference": {
+      "commit": null,
+      "pretraining": "none",
+      "source": "local engineering reference"
+    },
+    "unext": {
+      "adapter_revision": "N2.1",
+      "commit": "6ad0855114a35afbf81decf5dc912cd8de70476a",
+      "constructor": "UNext",
+      "kwargs": {
+        "deep_supervision": false,
+        "input_channels": 3,
+        "num_classes": 1
+      },
+      "licence": "MIT",
+      "name": "unext",
+      "objective": "primary raw logits only, no auxiliary loss",
+      "parameters": 1471921,
+      "pretrained": false,
+      "repo": "https://github.com/jeya-maria-jose/UNeXt-pytorch",
+      "scope": "shared recipe, random initialisation, no upstream checkpoint",
+      "source_sha256": {
+        "archs.py": "7486a70d6398484da496727f49f7b0d0c14aac0b49bda0cd34b4f877737831ba"
+      },
+      "versions": {
+        "timm": "1.0.30",
+        "torch": "2.10.0+cu130"
+      }
+    }
+  },
+  "platform": "Kaggle",
+  "run_seconds_reported_by_kaggle": 257.8,
+  "selective_scan": {
+    "dispatch": {
+      "bwd": 4200,
+      "fwd": 4848
+    },
+    "fixture": {
+      "forward_max_abs": 2.3283064365386963e-09,
+      "gradient_max_abs": 1.862645149230957e-09,
+      "gradient_tensors": 8
+    }
+  },
+  "settings": {
+    "batch": 4,
+    "epochs": 1,
+    "learning_rate": 0.001,
+    "loss": "equal binary cross entropy and smoothed soft Dice",
+    "optimizer": "AdamW",
+    "partition": 1,
+    "precision": "FP32",
+    "seed": 2027,
+    "size_px": 256,
+    "strict_determinism": false,
+    "weight_decay": 0.0001
+  },
+  "summary": {
+    "device_name": "Tesla T4",
+    "elapsed_s": 161.66487000800004,
+    "passed": [
+      "unet_reference",
+      "lraspp_mobilenet_v3",
+      "unext",
+      "egeunet",
+      "pranet",
+      "ultralight_vm_unet"
+    ],
+    "revision": "n2.3",
+    "smoke": false,
+    "split_hash": "76f2cd0ec00d8489952e203bfce722b5dcbd13ad234bc7e125c867cf984aa0d6",
+    "status": "PASS",
+    "test_decoded": 0,
+    "torch_version": "2.10.0+cu130",
+    "train": 700,
+    "unsuccessful": [],
+    "validation": 100
+  }
+}

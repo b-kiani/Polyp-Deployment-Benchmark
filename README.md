@@ -4,7 +4,26 @@
 
 How much does the learning-rate search affect the validation score of six polyp segmenters under the same training budget? How do the frozen checkpoints transfer to a second centre? The [N3 protocol](N3_PROTOCOL.md) describes this short-budget experiment. The [deployment protocol](PROTOCOL.md) addresses the separate question of whether a model meets a 33.3 ms frame deadline. N3 cannot establish deployment readiness.
 
-This revision records the training and external assessment code before external scoring. The archive [audit](far_audit.json) contains cohort checks only.
+Six models completed 67 learning-rate trials on Kvasir-SEG. Only U-Net changed learning rate when the search range widened. All six selected rates were inside the final search range. U-Net averaged 0.6566 validation Dice with the wider grid and 0.5168 with the restricted grid. This difference is descriptive because the same validation images informed both choices.
+
+Each FAR result uses one checkpoint frozen after five epochs with seed 2027. Kvasir Dice averages three seeds on the 100 validation images. The two columns differ in both cohort and seed coverage.
+
+| Model | Wide LR | Restricted LR | Kvasir Dice | FAR Dice (95% CI) | FAR IoU | Normal frames with any prediction |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| U-Net | 3e-05 | 0.0003 | 0.6566 | 0.347 (0.316–0.379) | 0.2573 | 91.02% |
+| LR-ASPP MobileNetV3 | 0.0003 | 0.0003 | 0.8317 | 0.609 (0.570–0.647) | 0.5105 | 57.83% |
+| UNeXt | 0.001 | 0.001 | 0.5867 | 0.315 (0.282–0.348) | 0.2271 | 96.68% |
+| EGE-UNet | 0.001 | 0.001 | 0.5532 | 0.320 (0.290–0.352) | 0.2269 | 99.87% |
+| PraNet | 0.0003 | 0.0003 | 0.6590 | 0.297 (0.259–0.335) | 0.2225 | 96.95% |
+| UltraLight VM-UNet | 0.001 | 0.001 | 0.5538 | 0.310 (0.279–0.338) | 0.2210 | 99.78% |
+
+FAR Dice and IoU are image means on **432 positive frames**. False-positive rates use **7,662 normal frames** after excluding all 87 occurrences of repeated frames.
+
+**LR-ASPP MobileNetV3 had the highest observed FAR Dice and the lowest false-positive rate.** It still marked 4,431 of 7,662 normal frames (57.83%) as positive. Requiring a connected region of at least 100 pixels reduced this to 4,309 frames (56.24%). These frame counts cannot be interpreted as alarms per procedure.
+
+Only LR-ASPP used an ImageNet-pretrained backbone, so this comparison cannot isolate the effect of architecture. This exploratory, single-centre, single-seed external analysis cannot establish clinical effectiveness or deployment speed.
+
+See the [complete results and reproducibility notes](N3_RESULTS.md), [trial curves](n3_trials.json), [frozen choices](n3_freeze.json) and [external estimates with 95% intervals](far_results.csv).
 
 ## Reproduce N3
 

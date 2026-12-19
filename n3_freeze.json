@@ -1,0 +1,242 @@
+[
+  {
+    "boundary": false,
+    "checkpoint": "db8f36a7e84bc9bc5e3aeb5c7a3bbc51601124c8bd0526a87c6b155ce98c61f8",
+    "checkpoint_file": "unet_reference-2027-232984be9cd2759d.pt",
+    "divergences": 0,
+    "extensions": [
+      1,
+      0
+    ],
+    "finalists": [
+      [
+        3e-05,
+        0.6566286750895958
+      ],
+      [
+        0.0001,
+        0.6502100211540175
+      ]
+    ],
+    "lr": 3e-05,
+    "mean_dice": 0.6566286750895958,
+    "model": "unet_reference",
+    "restricted_finalists": [
+      [
+        0.0003,
+        0.5167511015185591
+      ],
+      [
+        0.003,
+        0.5078372736558515
+      ]
+    ],
+    "restricted_lr": 0.0003,
+    "restricted_mean_dice": 0.5167511015185591,
+    "screen_boundary": false,
+    "seed": 2027,
+    "split": "a10b3b91dc5536e99defe5774b4a8ecd653840d0b2ea80e8de65af9530f6f60f",
+    "trial": "232984be9cd2759d0b13bc5eb53006ad6345308cae0da5262681364d50f7b2fe",
+    "trials": 15
+  },
+  {
+    "boundary": false,
+    "checkpoint": "4a34f9f1316c99e1a064ea5ba867d110d0b778ef8512456435375ddadf88f55e",
+    "checkpoint_file": "lraspp_mobilenet_v3-2027-7b430cce48aae9a0.pt",
+    "divergences": 0,
+    "extensions": [
+      0,
+      0
+    ],
+    "finalists": [
+      [
+        0.0003,
+        0.8316814940120553
+      ],
+      [
+        0.001,
+        0.8275884666421428
+      ]
+    ],
+    "lr": 0.0003,
+    "mean_dice": 0.8316814940120553,
+    "model": "lraspp_mobilenet_v3",
+    "restricted_finalists": [
+      [
+        0.0003,
+        0.8316814940120553
+      ],
+      [
+        0.001,
+        0.8275884666421428
+      ]
+    ],
+    "restricted_lr": 0.0003,
+    "restricted_mean_dice": 0.8316814940120553,
+    "screen_boundary": false,
+    "seed": 2027,
+    "split": "a10b3b91dc5536e99defe5774b4a8ecd653840d0b2ea80e8de65af9530f6f60f",
+    "trial": "7b430cce48aae9a0f35d980f64094a2f82798d0b41e14931a033f00ba3059711",
+    "trials": 10
+  },
+  {
+    "boundary": false,
+    "checkpoint": "eff47f2ecad4a43dba652bd5726f569bf9004a063125309f3f4137c5c4eaf6e1",
+    "checkpoint_file": "unext-2027-d5421cf09aa7f1c0.pt",
+    "divergences": 0,
+    "extensions": [
+      0,
+      0
+    ],
+    "finalists": [
+      [
+        0.001,
+        0.586679653730363
+      ],
+      [
+        0.003,
+        0.5576198153911834
+      ]
+    ],
+    "lr": 0.001,
+    "mean_dice": 0.586679653730363,
+    "model": "unext",
+    "restricted_finalists": [
+      [
+        0.001,
+        0.586679653730363
+      ],
+      [
+        0.003,
+        0.5576198153911834
+      ]
+    ],
+    "restricted_lr": 0.001,
+    "restricted_mean_dice": 0.586679653730363,
+    "screen_boundary": false,
+    "seed": 2027,
+    "split": "a10b3b91dc5536e99defe5774b4a8ecd653840d0b2ea80e8de65af9530f6f60f",
+    "trial": "d5421cf09aa7f1c04cc1ecc52232b549dda4555dc82c08c4d71fb2298290310b",
+    "trials": 10
+  },
+  {
+    "boundary": false,
+    "checkpoint": "f416d7e987ccbb8671bd100f8df400f4a53e2479967fc6a3474ac65ef308e6bb",
+    "checkpoint_file": "egeunet-2027-0326966b6bfd5d94.pt",
+    "divergences": 0,
+    "extensions": [
+      0,
+      0
+    ],
+    "finalists": [
+      [
+        0.001,
+        0.5532481543403742
+      ],
+      [
+        0.003,
+        0.5346859587874738
+      ]
+    ],
+    "lr": 0.001,
+    "mean_dice": 0.5532481543403742,
+    "model": "egeunet",
+    "restricted_finalists": [
+      [
+        0.001,
+        0.5532481543403742
+      ],
+      [
+        0.003,
+        0.5346859587874738
+      ]
+    ],
+    "restricted_lr": 0.001,
+    "restricted_mean_dice": 0.5532481543403742,
+    "screen_boundary": false,
+    "seed": 2027,
+    "split": "a10b3b91dc5536e99defe5774b4a8ecd653840d0b2ea80e8de65af9530f6f60f",
+    "trial": "0326966b6bfd5d94dc67d799ba5ad51b86e6f19df135baee1c5c5174c94dcf91",
+    "trials": 10
+  },
+  {
+    "boundary": false,
+    "checkpoint": "9597d1ff7580de02ca778f44c02f13bd33941c4edd0ae48211263d826b145130",
+    "checkpoint_file": "pranet-2027-192c05557a4e2d2c.pt",
+    "divergences": 0,
+    "extensions": [
+      0,
+      0
+    ],
+    "finalists": [
+      [
+        0.0003,
+        0.6589827434144385
+      ],
+      [
+        0.0001,
+        0.5494451312572859
+      ]
+    ],
+    "lr": 0.0003,
+    "mean_dice": 0.6589827434144385,
+    "model": "pranet",
+    "restricted_finalists": [
+      [
+        0.0003,
+        0.6589827434144385
+      ],
+      [
+        0.001,
+        0.5306780254315427
+      ]
+    ],
+    "restricted_lr": 0.0003,
+    "restricted_mean_dice": 0.6589827434144385,
+    "screen_boundary": false,
+    "seed": 2027,
+    "split": "a10b3b91dc5536e99defe5774b4a8ecd653840d0b2ea80e8de65af9530f6f60f",
+    "trial": "192c05557a4e2d2cf9c310100513a6189c111dde37dbb12f78b0f57973c62791",
+    "trials": 12
+  },
+  {
+    "boundary": false,
+    "checkpoint": "9ba5e40c0fe6638be3210322753a64d4b8ed644e8b24766c0e9cec9fefb90530",
+    "checkpoint_file": "ultralight_vm_unet-2027-9c561b27e067f89a.pt",
+    "divergences": 0,
+    "extensions": [
+      0,
+      0
+    ],
+    "finalists": [
+      [
+        0.001,
+        0.5537676322901058
+      ],
+      [
+        0.003,
+        0.5529117127463828
+      ]
+    ],
+    "lr": 0.001,
+    "mean_dice": 0.5537676322901058,
+    "model": "ultralight_vm_unet",
+    "restricted_finalists": [
+      [
+        0.001,
+        0.5537676322901058
+      ],
+      [
+        0.003,
+        0.5529117127463828
+      ]
+    ],
+    "restricted_lr": 0.001,
+    "restricted_mean_dice": 0.5537676322901058,
+    "screen_boundary": false,
+    "seed": 2027,
+    "split": "a10b3b91dc5536e99defe5774b4a8ecd653840d0b2ea80e8de65af9530f6f60f",
+    "trial": "9c561b27e067f89a851ab8e5970367b80aed0fb9783a523b411a4fd4f8ee5c56",
+    "trials": 10
+  }
+]

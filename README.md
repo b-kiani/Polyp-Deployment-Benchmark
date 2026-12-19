@@ -1,8 +1,20 @@
 # Polyp Deployment Benchmark
 
-**Kvasir-SEG engineering pilot · 19 December 2026**
+**N3 · Kvasir-SEG learning-rate search and FAR-POLYP-SEG external validation**
 
-Can a polyp segmentation model chosen on development data meet a 33.3 ms software frame deadline on a later day? The [study protocol](PROTOCOL.md) defines that prospective test. This release measures the cost of **training** and checks whether checkpoints restore correctly. Deployment latency, final segmentation accuracy and external generalisation remain unmeasured.
+How much does the learning-rate search affect the validation score of six polyp segmenters under the same training budget? How do the frozen checkpoints transfer to a second centre? The [N3 protocol](N3_PROTOCOL.md) describes this short-budget experiment. The [deployment protocol](PROTOCOL.md) addresses the separate question of whether a model meets a 33.3 ms frame deadline. N3 cannot establish deployment readiness.
+
+This revision records the training and external assessment code before external scoring. The archive [audit](far_audit.json) contains cohort checks only.
+
+## Reproduce N3
+
+1. Read [data access and attribution](DATA_ACCESS.md). Run `python verify_n3_splits.py` from this directory. Use the [N3 assignments](n3_splits.csv). Ordinals 138, 395 and 719 were exposed in N0 and are excluded from all partitions. Each retains 700 training and 100 validation images and the same **197 sealed internal test images**. Kvasir-SEG patient independence remains unverified.
+2. Import [N3](N3.ipynb) into a private Kaggle notebook with T4 x2 and internet enabled. It reconstructs both split digests, reads partition 1 development data and runs two workers in the N2 software environment described below. Retain the two output folders privately. Require two passing workers and the final six-model freeze digest. Hold the learning rates, snapshots and thresholds fixed.
+3. Run the [FAR audit](N3_FAR_Audit.ipynb) in a private CPU notebook with internet enabled and a private N0 or N1c pairs.csv attached. The original run supplied only the two fingerprint columns of that file in memory. The public notebook reads them from the attachment and verifies the same combined digest. Check the [observed counts and overlap screen](far_audit.json). Investigate any alerts before scoring.
+4. Attach the saved N3 output to [N3 FAR](N3_FAR.ipynb) as a private notebook input. Set the expected freeze digest to the one printed by your own training job. Run with internet and a T4 x2 runtime. The evaluation uses one GPU, checks all checkpoint digests, rebuilds the models and scores all eligible FAR frames. Keep all weights, private per-frame records and logs off GitHub. Never feed FAR scores back into N3.
+5. Cite [Kvasir-SEG](https://doi.org/10.1007/978-3-030-37734-2_37), [FAR-POLYP-SEG](https://doi.org/10.5281/zenodo.20284781), the [FAR dataset paper](https://doi.org/10.1007/s10278-026-02268-5) and all used model sources. The FAR authors released the data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We resize the input and binarise JPEG reference masks at 128 for evaluation.
+
+## Historical N2 training pilot
 
 ## Reproduce the pilot
 
@@ -45,7 +57,7 @@ The in-memory training order and flips are seeded. GPU interpolation gradients m
 
 [Provisional assignments](provisional_splits.csv) use zero-based positions in the lexicographically sorted list of source image stems. Component numbers follow first appearance. [Grouping constraints](split_constraints.csv) preserve 18 automated and four precautionary visual links. Patient independence remains unknown.
 
-N2 decoded **zero test images**. N0 ran before the split existed. Three of its disposable training examples later entered the historical 200-image holdout. [The exclusion list](holdout_exclusions.csv) flags all three singleton groups. Excluding them would leave 197 candidate test images, pending independent review. The published pilot split preserves the original assignments so this run can be reproduced.
+N2 decoded **zero test images**. N0 ran before the split existed. Three of its disposable training examples later entered the historical 200-image holdout. [The exclusion list](holdout_exclusions.csv) flags all three singleton groups. N3 now removes those three and keeps the remaining 197 sealed. The published pilot split preserves the original assignments so this run can be reproduced.
 
 ## Data and attribution
 

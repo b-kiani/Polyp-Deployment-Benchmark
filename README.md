@@ -1,14 +1,33 @@
 # Polyp Deployment Benchmark
 
+## N5 | Final checkpoint evaluation
+
+**Evaluation pending.** The [N5 protocol](N5_PROTOCOL.md) specifies the accuracy and timing analyses. It covers 54 main fits, nine paired U-Net controls and nine supplementary nnU-Net fits. The internal evaluation uses 197 Kvasir-SEG images withheld through N4. FAR-POLYP-SEG is exploratory because we saw N3 results on this cohort. The three-day timing comparison uses only development Dice and validation frames. The training and development scores below do not establish whether a model meets the 33.3 ms deadline.
+
+### Reproduce N5
+
+1. Read the [data terms and citations](DATA_ACCESS.md). Use Python 3.12 or later to run `python verify_n4.py --require-results` and `python verify_nnunet.py --require-results`. The public files describe the runs. Replaying the evaluation requires the original private checkpoint files matching those digests.
+2. Import the [GPU notebook](N5.ipynb) in a fresh private Kaggle session with internet enabled and T4 GPUs. Attach both N4 shards and the supplementary nnU-Net training output privately. Set `DAY=1` and `ACCURACY=True` for the initial evaluation. Preserve the validation checks, timing samples and summaries. Keep weights, images, case-level outputs and logs private. Use the [CPU notebook](N5_CPU.ipynb) in a separate private CPU session for supported thread counts.
+3. Repeat timing with `DAY=2` and `ACCURACY=False`. Use a fresh session on a different UTC date with starts at least 18 hours apart for each target. Replace `D1`, `D2` and `D3` below with each day's primary timing directory containing `timing_samples.csv` and `timing_summary.json`. For multiple targets, pass a space-separated list of the same supported targets for each day. Keep supplementary nnU-Net directories separate.
+4. Run the first two commands below after days one and two respectively. Archive `choices.json` and the printed SHA-256 digest independently before day three. Set `DAY=3`, `ACCURACY=False` and `LOCK_SHA256` to that digest in a fresh session with the same date and spacing rules. After timing, replace `DIGEST` in the final command with the archived value. Use new output filenames for reruns.
+
+~~~sh
+python n5selection.py describe --validation n4_results.json --day1 D1 --output day1.json
+python n5selection.py freeze --validation n4_results.json --day1 D1 --day2 D2 --output choices.json
+python n5selection.py assess --validation n4_results.json --day1 D1 --day2 D2 --day3 D3 --lock choices.json --lock-sha256 DIGEST --output assessment.json
+~~~
+
+The [evaluation worker](n5run.py) uses the [data loader](n5data.py), [checkpoint readers](n5models.py), [image metrics](n5metrics.py) and [statistical analysis](n5stats.py). The [timing code](n5timing.py) records batch-one inference and pipeline latencies. The [selection code](n5selection.py) evaluates the frozen choices against third-day pipeline p95. Run the synthetic [analysis checks](n5stats_test.py) with `python -B n5stats_test.py` and NumPy installed, and the [decision checks](n5selection_test.py) with `python -B n5selection_test.py`.
+
 ## Seventh benchmark | nnU-Net 2D
 
 The [separate nnU-Net protocol](NNUNET_PROTOCOL.md) uses the same development partitions, seeds and scheduled iterations. It keeps the framework's training recipe and excludes this supplementary analysis from the main six-model rankings. [Training notebook](N4_nnUNet.ipynb) · [Verification code](verify_nnunet.py)
 
-Across [nine supplementary fits](NNUNET_RESULTS.md), the budget-limited 2D pipeline averaged **0.8162 validation Dice** (SD 0.0178) and **0.7366 IoU** on Kvasir-SEG. These development scores cover three overlapping partitions and three seeds. The internal test set remains sealed.
+Across [nine supplementary fits](NNUNET_RESULTS.md), the budget-limited 2D pipeline averaged **0.8162 validation Dice** (SD 0.0178) and **0.7366 IoU** on Kvasir-SEG. These development scores cover three overlapping partitions and three seeds. The internal test set stayed sealed throughout supplementary training.
 
 ## N4 | Full training on Kvasir-SEG
 
-The [N4 protocol](N4_PROTOCOL.md) fixes 50 epochs per fit across three development partitions and three initialisations. The [schedule](n4_plan.json) covers 54 main fits and nine paired U-Net controls. The three exposed images stay excluded and the remaining 197 internal test images stay sealed. [Training notebook](N4.ipynb) · [Plan and results checks](verify_n4.py) · [Development analysis](summarise_n4.py)
+The [N4 protocol](N4_PROTOCOL.md) fixes 50 epochs per fit across three development partitions and three initialisations. The [schedule](n4_plan.json) covers 54 main fits and nine paired U-Net controls. N4 excluded the three exposed images and kept the remaining 197 test images sealed. [Training notebook](N4.ipynb) · [Plan and results checks](verify_n4.py) · [Development analysis](summarise_n4.py)
 
 All 54 main fits and nine matched U-Net controls completed 50 epochs each, for 551,250 optimiser updates. We compared the six main models by final-epoch validation Dice across all nine partition and seed combinations. **LR-ASPP MobileNetV3** had the highest observed mean (0.8671). Only LR-ASPP used an ImageNet-pretrained backbone. These results cannot isolate the effect of architecture.
 
@@ -57,7 +76,7 @@ See the [complete results and reproducibility notes](N3_RESULTS.md), [trial curv
 
 ## Reproduce N3
 
-1. Read [data access and attribution](DATA_ACCESS.md). Run `python verify_n3_splits.py` from this directory. Use the [N3 assignments](n3_splits.csv). Ordinals 138, 395 and 719 were exposed in N0 and are excluded from all partitions. Each retains 700 training and 100 validation images and the same **197 sealed internal test images**. Kvasir-SEG patient independence remains unverified.
+1. Read [data access and attribution](DATA_ACCESS.md). Run `python verify_n3_splits.py` from this directory. Use the [N3 assignments](n3_splits.csv). Ordinals 138, 395 and 719 were exposed in N0 and are excluded from all partitions. Each N3 partition held 700 training and 100 validation images, with the same **197 internal test images** reserved for later evaluation. Kvasir-SEG patient independence remains unverified.
 2. Import [N3](N3.ipynb) into a private Kaggle notebook with T4 x2 and internet enabled. It reconstructs both split digests, reads partition 1 development data and runs two workers in the N2 software environment described below. Retain the two output folders privately. Require two passing workers and the final six-model freeze digest. Hold the learning rates, snapshots and thresholds fixed.
 3. Run the [FAR audit](N3_FAR_Audit.ipynb) in a private CPU notebook with internet enabled and a private N0 or N1c pairs.csv attached. The original run supplied only the two fingerprint columns of that file in memory. The public notebook reads them from the attachment and verifies the same combined digest. Check the [observed counts and overlap screen](far_audit.json). Investigate any alerts before scoring.
 4. Attach the saved N3 output to [N3 FAR](N3_FAR.ipynb) as a private notebook input. Set the expected freeze digest to the one printed by your own training job. Run with internet and a T4 x2 runtime. The evaluation uses one GPU, checks all checkpoint digests, rebuilds the models and scores all eligible FAR frames. Keep all weights, private per-frame records and logs off GitHub. Never feed FAR scores back into N3.
@@ -106,7 +125,7 @@ The in-memory training order and flips are seeded. GPU interpolation gradients m
 
 [Provisional assignments](provisional_splits.csv) use zero-based positions in the lexicographically sorted list of source image stems. Component numbers follow first appearance. [Grouping constraints](split_constraints.csv) preserve 18 automated and four precautionary visual links. Patient independence remains unknown.
 
-N2 decoded **zero test images**. N0 ran before the split existed. Three of its disposable training examples later entered the historical 200-image holdout. [The exclusion list](holdout_exclusions.csv) flags all three singleton groups. N3 now removes those three and keeps the remaining 197 sealed. The published pilot split preserves the original assignments so this run can be reproduced.
+N2 decoded **zero test images**. N0 ran before the split existed. Three of its disposable training examples later entered the historical 200-image holdout. [The exclusion list](holdout_exclusions.csv) flags all three singleton groups. N3 excluded those three images. The other 197 stayed sealed through N4. The published pilot split preserves the original assignments so this run can be reproduced.
 
 ## Data and attribution
 

@@ -1,5 +1,11 @@
 # Polyp Deployment Benchmark
 
+## N4 | Full training on Kvasir-SEG
+
+The [N4 protocol](N4_PROTOCOL.md) fixes 50 epochs per fit across three development partitions and three initialisations. The [schedule](n4_plan.json) covers 54 main fits and nine paired U-Net controls. The three exposed images stay excluded and the remaining 197 internal test images stay sealed. [Training notebook](N4.ipynb) · [Plan and results checks](verify_n4.py) · [Development analysis](summarise_n4.py)
+
+This revision records the plan and analysis before N4 training. The results below are from the earlier five-epoch N3 experiment.
+
 **N3 · Kvasir-SEG learning-rate search and FAR-POLYP-SEG external validation**
 
 How much does the learning-rate search affect the validation score of six polyp segmenters under the same training budget? How do the frozen checkpoints transfer to a second centre? The [N3 protocol](N3_PROTOCOL.md) describes this short-budget experiment. The [deployment protocol](PROTOCOL.md) addresses the separate question of whether a model meets a 33.3 ms frame deadline. N3 cannot establish deployment readiness.

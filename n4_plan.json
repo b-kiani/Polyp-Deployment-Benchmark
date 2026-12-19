@@ -1,0 +1,583 @@
+{
+  "batch": 4,
+  "engine": "736373b5d52eca5dd12fa82e7c544578d14137d4922fda2ef6aa4f415696d0e4",
+  "epochs": 50,
+  "freeze": "1fac5ff66de102edf5107e3af1d46bb623d98b77efb27fea5bd453658a8a64e2",
+  "jobs": [
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 3e-05,
+      "model": "unet_reference",
+      "partition": 1,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "pranet",
+      "partition": 1,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.001,
+      "model": "unext",
+      "partition": 1,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "lraspp_mobilenet_v3",
+      "partition": 1,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "egeunet",
+      "partition": 1,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "ultralight_vm_unet",
+      "partition": 1,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "restricted",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "unet_reference",
+      "partition": 1,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "restricted",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "unet_reference",
+      "partition": 1,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "pranet",
+      "partition": 1,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.001,
+      "model": "unext",
+      "partition": 1,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "lraspp_mobilenet_v3",
+      "partition": 1,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "egeunet",
+      "partition": 1,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "ultralight_vm_unet",
+      "partition": 1,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 3e-05,
+      "model": "unet_reference",
+      "partition": 1,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 3e-05,
+      "model": "unet_reference",
+      "partition": 1,
+      "seed": 2029,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "pranet",
+      "partition": 1,
+      "seed": 2029,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.001,
+      "model": "unext",
+      "partition": 1,
+      "seed": 2029,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "lraspp_mobilenet_v3",
+      "partition": 1,
+      "seed": 2029,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "egeunet",
+      "partition": 1,
+      "seed": 2029,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "ultralight_vm_unet",
+      "partition": 1,
+      "seed": 2029,
+      "shard": "A"
+    },
+    {
+      "arm": "restricted",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "unet_reference",
+      "partition": 1,
+      "seed": 2029,
+      "shard": "A"
+    },
+    {
+      "arm": "restricted",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "unet_reference",
+      "partition": 2,
+      "seed": 2027,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "pranet",
+      "partition": 2,
+      "seed": 2027,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.001,
+      "model": "unext",
+      "partition": 2,
+      "seed": 2027,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "lraspp_mobilenet_v3",
+      "partition": 2,
+      "seed": 2027,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "egeunet",
+      "partition": 2,
+      "seed": 2027,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "ultralight_vm_unet",
+      "partition": 2,
+      "seed": 2027,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 3e-05,
+      "model": "unet_reference",
+      "partition": 2,
+      "seed": 2027,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 3e-05,
+      "model": "unet_reference",
+      "partition": 2,
+      "seed": 2028,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "pranet",
+      "partition": 2,
+      "seed": 2028,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.001,
+      "model": "unext",
+      "partition": 2,
+      "seed": 2028,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "lraspp_mobilenet_v3",
+      "partition": 2,
+      "seed": 2028,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "egeunet",
+      "partition": 2,
+      "seed": 2028,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "ultralight_vm_unet",
+      "partition": 2,
+      "seed": 2028,
+      "shard": "B"
+    },
+    {
+      "arm": "restricted",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "unet_reference",
+      "partition": 2,
+      "seed": 2028,
+      "shard": "B"
+    },
+    {
+      "arm": "restricted",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "unet_reference",
+      "partition": 2,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "pranet",
+      "partition": 2,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.001,
+      "model": "unext",
+      "partition": 2,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "lraspp_mobilenet_v3",
+      "partition": 2,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "egeunet",
+      "partition": 2,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "ultralight_vm_unet",
+      "partition": 2,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 3e-05,
+      "model": "unet_reference",
+      "partition": 2,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 3e-05,
+      "model": "unet_reference",
+      "partition": 3,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "pranet",
+      "partition": 3,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.001,
+      "model": "unext",
+      "partition": 3,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "lraspp_mobilenet_v3",
+      "partition": 3,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "egeunet",
+      "partition": 3,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "ultralight_vm_unet",
+      "partition": 3,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "restricted",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "unet_reference",
+      "partition": 3,
+      "seed": 2027,
+      "shard": "A"
+    },
+    {
+      "arm": "restricted",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "unet_reference",
+      "partition": 3,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "pranet",
+      "partition": 3,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.001,
+      "model": "unext",
+      "partition": 3,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "lraspp_mobilenet_v3",
+      "partition": 3,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "egeunet",
+      "partition": 3,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "ultralight_vm_unet",
+      "partition": 3,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 3e-05,
+      "model": "unet_reference",
+      "partition": 3,
+      "seed": 2028,
+      "shard": "A"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 3e-05,
+      "model": "unet_reference",
+      "partition": 3,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.0003,
+      "model": "pranet",
+      "partition": 3,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 0,
+      "lr": 0.001,
+      "model": "unext",
+      "partition": 3,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "lraspp_mobilenet_v3",
+      "partition": 3,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "egeunet",
+      "partition": 3,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "wide",
+      "lane": 1,
+      "lr": 0.001,
+      "model": "ultralight_vm_unet",
+      "partition": 3,
+      "seed": 2029,
+      "shard": "B"
+    },
+    {
+      "arm": "restricted",
+      "lane": 1,
+      "lr": 0.0003,
+      "model": "unet_reference",
+      "partition": 3,
+      "seed": 2029,
+      "shard": "B"
+    }
+  ],
+  "split": "a10b3b91dc5536e99defe5774b4a8ecd653840d0b2ea80e8de65af9530f6f60f",
+  "subsets": {
+    "1": "7fde2e5ccb05dce2dfe46454bd400c840fe94766f101cfae29b2168e24cd3ae7",
+    "2": "6d0828cdec4297dd6cb357ea7213676eac66e49c0dd06ceec67f040c9329ec7a",
+    "3": "ce95bb14768d380bd0e4b7119ab62722facac7548f5489fea2e16410a85c8e25"
+  },
+  "updates": 8750,
+  "version": 1
+}

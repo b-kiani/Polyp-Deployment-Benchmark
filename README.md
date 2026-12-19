@@ -1,5 +1,9 @@
 # Polyp Deployment Benchmark
 
+## Seventh benchmark | nnU-Net 2D
+
+The [separate nnU-Net protocol](NNUNET_PROTOCOL.md) uses the same development partitions, seeds and scheduled iterations. It keeps the framework's training recipe and excludes this supplementary analysis from the main six-model rankings. [Training notebook](N4_nnUNet.ipynb) · [Verification code](verify_nnunet.py)
+
 ## N4 | Full training on Kvasir-SEG
 
 The [N4 protocol](N4_PROTOCOL.md) fixes 50 epochs per fit across three development partitions and three initialisations. The [schedule](n4_plan.json) covers 54 main fits and nine paired U-Net controls. The three exposed images stay excluded and the remaining 197 internal test images stay sealed. [Training notebook](N4.ipynb) · [Plan and results checks](verify_n4.py) · [Development analysis](summarise_n4.py)

@@ -2,7 +2,9 @@
 
 ## N5 | Final checkpoint evaluation
 
-**Evaluation pending.** The [N5 protocol](N5_PROTOCOL.md) specifies the accuracy and timing analyses. It covers 54 main fits, nine paired U-Net controls and nine supplementary nnU-Net fits. The internal evaluation uses 197 Kvasir-SEG images withheld through N4. FAR-POLYP-SEG is exploratory because we saw N3 results on this cohort. The three-day timing comparison uses only development Dice and validation frames. The training and development scores below do not establish whether a model meets the 33.3 ms deadline.
+**Interim results from day one.** See the [held-out and external accuracy results](N5_ACCURACY.md) and [accuracy table](n5_accuracy.csv). The [day-one timing report](N5_TIMING_DAY1.md) and [timing table](n5_timing_day1.csv) cover the available targets. The three-day comparison remains open. We will freeze the choices after the second calibration session and assess them on the third day.
+
+The [evaluation protocol](N5_PROTOCOL.md) keeps nnU-Net separate from the main comparison. FAR-POLYP-SEG results are exploratory because the pilot used this cohort. Independent review of image groups remains pending. Only development scores and validation frame timings inform the deployment choices.
 
 ### Reproduce N5
 

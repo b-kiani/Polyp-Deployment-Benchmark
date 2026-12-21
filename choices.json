@@ -1,0 +1,1406 @@
+{
+  "deadline_ms": 33.3,
+  "frozen_utc": "2026-12-21T12:16:58.506020+00:00",
+  "kind": "N5_two_day_lock",
+  "panel": {
+    "egeunet": {
+      "checkpoint": "c3120a801a50cbcdcd25af5e5b703331b4bdfe07aba3b14ead95864e53855859",
+      "validation_dice": 0.6421376088002473
+    },
+    "lraspp_mobilenet_v3": {
+      "checkpoint": "fdf2a253cd92a976e9813e683251a4020924c514e598465cf337ba01266efc40",
+      "validation_dice": 0.8700921382302274
+    },
+    "pranet": {
+      "checkpoint": "eff50085c840cf8e261d53e646373136c43b606c3d6844130067c7b977799a11",
+      "validation_dice": 0.8263277892426717
+    },
+    "ultralight_vm_unet": {
+      "checkpoint": "22e787b72ed640f215405512018729aea610aed7200c7e8c0cfb584f4ff3b9df",
+      "validation_dice": 0.6871500119153093
+    },
+    "unet_reference": {
+      "checkpoint": "96416f2a253cf9a672a68d77d8af41a2d0d41102fef5d11da937b599be1f8630",
+      "validation_dice": 0.7958365490745842
+    },
+    "unext": {
+      "checkpoint": "d94cbfd3205b0c9a876f2009155e959290138ec5e7102d2c831c0d847878bb84",
+      "validation_dice": 0.7227359124696352
+    }
+  },
+  "selection_sha256": "3c7063c90a33f0586e69953302c343e6d63a33cb80a248a9710d395e9000d103",
+  "targets": {
+    "cpu_fp32_t1": {
+      "choices": {
+        "inference_mean": null,
+        "pipeline_p95": null
+      },
+      "daily": [
+        {
+          "egeunet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 44.511905391,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 44.3123965,
+              "p95_ms": 46.803076450000006,
+              "p95_pass": false,
+              "p99_ms": 50.11648964
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 57.333266438,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 55.9434815,
+              "p95_ms": 63.12497035,
+              "p95_pass": false,
+              "p99_ms": 86.70376438
+            }
+          },
+          "lraspp_mobilenet_v3": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 39.669144019,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 39.345455,
+              "p95_ms": 42.8647584,
+              "p95_pass": false,
+              "p99_ms": 46.48689587
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 52.629069297,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 51.339615,
+              "p95_ms": 57.80178755,
+              "p95_pass": false,
+              "p99_ms": 81.49627122
+            }
+          },
+          "pranet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 351.900008274,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 350.70232,
+              "p95_ms": 362.39993960000004,
+              "p95_pass": false,
+              "p99_ms": 379.99857904000004
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 364.138684927,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 362.1349415,
+              "p95_ms": 385.2426451,
+              "p95_pass": false,
+              "p99_ms": 394.11966839999997
+            }
+          },
+          "unet_reference": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 1961.061447408,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 1960.2955345,
+              "p95_ms": 2003.7965967999999,
+              "p95_pass": false,
+              "p99_ms": 2021.54103746
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 1979.192342166,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 1977.937755,
+              "p95_ms": 2027.5206209,
+              "p95_pass": false,
+              "p99_ms": 2048.25598641
+            }
+          },
+          "unext": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 63.69183354,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 63.3496635,
+              "p95_ms": 67.2519253,
+              "p95_pass": false,
+              "p99_ms": 70.32356778
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 76.725757631,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 75.32145,
+              "p95_ms": 84.185547,
+              "p95_pass": false,
+              "p99_ms": 104.67555775
+            }
+          }
+        },
+        {
+          "egeunet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 41.786136227,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 41.5317215,
+              "p95_ms": 43.370427549999995,
+              "p95_pass": false,
+              "p99_ms": 48.91456615
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 54.655241512,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 53.353382,
+              "p95_ms": 59.3410907,
+              "p95_pass": false,
+              "p99_ms": 85.37402370000001
+            }
+          },
+          "lraspp_mobilenet_v3": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 36.626952671,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 36.496364,
+              "p95_ms": 38.3687761,
+              "p95_pass": false,
+              "p99_ms": 42.18318664
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 49.524680611,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 48.2074725,
+              "p95_ms": 54.5746315,
+              "p95_pass": false,
+              "p99_ms": 80.54319652
+            }
+          },
+          "pranet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 303.507662939,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 302.5210705,
+              "p95_ms": 313.19888535,
+              "p95_pass": false,
+              "p99_ms": 328.92855019999996
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 317.218546842,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 315.0388525,
+              "p95_ms": 339.93869535000005,
+              "p95_pass": false,
+              "p99_ms": 349.34242764
+            }
+          },
+          "unet_reference": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 1521.547945481,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 1518.358876,
+              "p95_ms": 1557.11012285,
+              "p95_pass": false,
+              "p99_ms": 1577.2957955999998
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 1536.2048299619998,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 1533.59234,
+              "p95_ms": 1573.5302296,
+              "p95_pass": false,
+              "p99_ms": 1592.91010435
+            }
+          },
+          "unext": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 56.87329958,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 56.6937015,
+              "p95_ms": 58.83952125,
+              "p95_pass": false,
+              "p99_ms": 64.52553707
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 70.09318960600001,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 68.7891085,
+              "p95_ms": 74.9182894,
+              "p95_pass": false,
+              "p99_ms": 100.72148808
+            }
+          }
+        }
+      ],
+      "eligible": {
+        "inference_mean": [],
+        "pipeline_p95": []
+      },
+      "sessions": [
+        {
+          "environment": {
+            "affinity_count": 4,
+            "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+            "cpu_max": "400000 100000",
+            "cuda": null,
+            "cudnn": null,
+            "gpu": null,
+            "gpu_bytes": null,
+            "interop_threads": 1,
+            "logical_cpus": 4,
+            "machine": "x86_64",
+            "numpy": "2.1.3",
+            "pillow": "13.0.0",
+            "python": "3.13.18",
+            "system": "Linux",
+            "threads": 1,
+            "timer_resolution_s": 1e-09,
+            "torch": "2.11.0+cpu"
+          },
+          "finished_utc": "2026-12-19T19:32:57.624880+00:00",
+          "frames_sha256": "1ff581402c98e014295482fa5924b14e70234edcd6d906c1cf4a85fad84c81a5",
+          "peak_allocated_bytes": null,
+          "process_peak_rss_bytes": 1394704384,
+          "residency": "all_resident",
+          "samples_sha256": "305f05a8a677b4a205acd5b91ede743b429e834c691c3e20de6fbe018a9d3578",
+          "session_nonce": "5ec692a658e16df943013acbc16ab7b4",
+          "skipped": {
+            "ultralight_vm_unet": "Official fused selective scan requires CUDA"
+          },
+          "started_utc": "2026-12-19T18:05:36.838399+00:00",
+          "summary_sha256": "267d8af69fcbb768ae692df6e36437c86ed17f6fc6479a34ed322db8d16f4064",
+          "timing_sha256": "f9a38bb86f768e157dbb9106de70067b06c37cf531a072791642e95b9383efa4"
+        },
+        {
+          "environment": {
+            "affinity_count": 4,
+            "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+            "cpu_max": "400000 100000",
+            "cuda": null,
+            "cudnn": null,
+            "gpu": null,
+            "gpu_bytes": null,
+            "interop_threads": 1,
+            "logical_cpus": 4,
+            "machine": "x86_64",
+            "numpy": "2.1.3",
+            "pillow": "13.0.0",
+            "python": "3.13.18",
+            "system": "Linux",
+            "threads": 1,
+            "timer_resolution_s": 1e-09,
+            "torch": "2.11.0+cpu"
+          },
+          "finished_utc": "2026-12-21T07:11:54.774655+00:00",
+          "frames_sha256": "1ff581402c98e014295482fa5924b14e70234edcd6d906c1cf4a85fad84c81a5",
+          "peak_allocated_bytes": null,
+          "process_peak_rss_bytes": 1386536960,
+          "residency": "all_resident",
+          "samples_sha256": "be16ea1f67405b5f22e520c0e5a3514f41544eab5d034fc402db16df26de3b9e",
+          "session_nonce": "d44718a685eb084148195f8a0f1b6a14",
+          "skipped": {
+            "ultralight_vm_unet": "Official fused selective scan requires CUDA"
+          },
+          "started_utc": "2026-12-21T06:02:14.280807+00:00",
+          "summary_sha256": "596160955654e3ae17ba34346b83796d14b699d2e92fc666a222561cf90d9f4a",
+          "timing_sha256": "f9a38bb86f768e157dbb9106de70067b06c37cf531a072791642e95b9383efa4"
+        }
+      ]
+    },
+    "cpu_fp32_t2": {
+      "choices": {
+        "inference_mean": "lraspp_mobilenet_v3",
+        "pipeline_p95": null
+      },
+      "daily": [
+        {
+          "egeunet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 36.559578838,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 36.1912,
+              "p95_ms": 38.8941217,
+              "p95_pass": false,
+              "p99_ms": 43.67877246
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 49.127355560000005,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 47.8494335,
+              "p95_ms": 57.75439275,
+              "p95_pass": false,
+              "p99_ms": 75.46664937999999
+            }
+          },
+          "lraspp_mobilenet_v3": {
+            "inference": {
+              "fraction_on_time": 0.964,
+              "mean_ms": 29.779655552999998,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 964,
+              "p50_ms": 29.2579945,
+              "p95_ms": 32.494424699999996,
+              "p95_pass": true,
+              "p99_ms": 43.5807851
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 42.468851318000006,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 41.1578855,
+              "p95_ms": 48.01530985,
+              "p95_pass": false,
+              "p99_ms": 69.24872744
+            }
+          },
+          "pranet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 228.666993336,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 226.5860875,
+              "p95_ms": 244.25523905,
+              "p95_pass": false,
+              "p99_ms": 273.96999499000003
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 240.112806505,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 237.5367565,
+              "p95_ms": 263.0129067,
+              "p95_pass": false,
+              "p99_ms": 283.39407609
+            }
+          },
+          "unet_reference": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 1020.445499075,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 1018.467997,
+              "p95_ms": 1059.0699619,
+              "p95_pass": false,
+              "p99_ms": 1078.40999026
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 1035.9464018459998,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 1034.591018,
+              "p95_ms": 1075.69122225,
+              "p95_pass": false,
+              "p99_ms": 1095.41905752
+            }
+          },
+          "unext": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 39.93104466,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 39.6805825,
+              "p95_ms": 42.70343845,
+              "p95_pass": false,
+              "p99_ms": 47.97882064
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 52.757643724,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 51.197524,
+              "p95_ms": 65.9784363,
+              "p95_pass": false,
+              "p99_ms": 79.90074534
+            }
+          }
+        },
+        {
+          "egeunet": {
+            "inference": {
+              "fraction_on_time": 0.003,
+              "mean_ms": 35.391264181000004,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 3,
+              "p50_ms": 35.2194655,
+              "p95_ms": 37.003268649999995,
+              "p95_pass": false,
+              "p99_ms": 39.15243072
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 48.289468138,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 46.9245745,
+              "p95_ms": 55.6327501,
+              "p95_pass": false,
+              "p99_ms": 77.01772991
+            }
+          },
+          "lraspp_mobilenet_v3": {
+            "inference": {
+              "fraction_on_time": 0.99,
+              "mean_ms": 28.381557092,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 990,
+              "p50_ms": 28.1542355,
+              "p95_ms": 30.005450149999998,
+              "p95_pass": true,
+              "p99_ms": 33.20189807
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 41.336321964,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 40.126833,
+              "p95_ms": 45.8697365,
+              "p95_pass": false,
+              "p99_ms": 70.38039245
+            }
+          },
+          "pranet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 207.19815520199998,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 206.510835,
+              "p95_ms": 215.89541415,
+              "p95_pass": false,
+              "p99_ms": 244.03433796000002
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 220.355024283,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 218.7254635,
+              "p95_ms": 243.69632215000001,
+              "p95_pass": false,
+              "p99_ms": 256.55640618
+            }
+          },
+          "unet_reference": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 777.886848245,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 774.381546,
+              "p95_ms": 814.3017645499999,
+              "p95_pass": false,
+              "p99_ms": 828.72124938
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 790.879786781,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 786.858051,
+              "p95_ms": 827.6510335,
+              "p95_pass": false,
+              "p99_ms": 840.0946542
+            }
+          },
+          "unext": {
+            "inference": {
+              "fraction_on_time": 0.615,
+              "mean_ms": 33.262961856,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 615,
+              "p50_ms": 33.0998115,
+              "p95_ms": 34.5352571,
+              "p95_pass": false,
+              "p99_ms": 35.97696789
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 46.555478858,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 45.0886505,
+              "p95_ms": 56.2950219,
+              "p95_pass": false,
+              "p99_ms": 75.00996405
+            }
+          }
+        }
+      ],
+      "eligible": {
+        "inference_mean": [
+          "lraspp_mobilenet_v3"
+        ],
+        "pipeline_p95": []
+      },
+      "sessions": [
+        {
+          "environment": {
+            "affinity_count": 4,
+            "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+            "cpu_max": "400000 100000",
+            "cuda": null,
+            "cudnn": null,
+            "gpu": null,
+            "gpu_bytes": null,
+            "interop_threads": 1,
+            "logical_cpus": 4,
+            "machine": "x86_64",
+            "numpy": "2.1.3",
+            "pillow": "13.0.0",
+            "python": "3.13.18",
+            "system": "Linux",
+            "threads": 2,
+            "timer_resolution_s": 1e-09,
+            "torch": "2.11.0+cpu"
+          },
+          "finished_utc": "2026-12-19T20:21:52.137945+00:00",
+          "frames_sha256": "1ff581402c98e014295482fa5924b14e70234edcd6d906c1cf4a85fad84c81a5",
+          "peak_allocated_bytes": null,
+          "process_peak_rss_bytes": 1373331456,
+          "residency": "all_resident",
+          "samples_sha256": "1fd6b48ae4154886edff0b1f7d7a61ec2f957e78d7a17867d6ae07303b516886",
+          "session_nonce": "578c1cb5070e84bb8d5b33be1ebbcc94",
+          "skipped": {
+            "ultralight_vm_unet": "Official fused selective scan requires CUDA"
+          },
+          "started_utc": "2026-12-19T19:33:17.564774+00:00",
+          "summary_sha256": "ab14677d6422d9c8df632825a4b27d9ecf529379858031765b98d745bd688c9d",
+          "timing_sha256": "f9a38bb86f768e157dbb9106de70067b06c37cf531a072791642e95b9383efa4"
+        },
+        {
+          "environment": {
+            "affinity_count": 4,
+            "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+            "cpu_max": "400000 100000",
+            "cuda": null,
+            "cudnn": null,
+            "gpu": null,
+            "gpu_bytes": null,
+            "interop_threads": 1,
+            "logical_cpus": 4,
+            "machine": "x86_64",
+            "numpy": "2.1.3",
+            "pillow": "13.0.0",
+            "python": "3.13.18",
+            "system": "Linux",
+            "threads": 2,
+            "timer_resolution_s": 1e-09,
+            "torch": "2.11.0+cpu"
+          },
+          "finished_utc": "2026-12-21T07:51:13.982383+00:00",
+          "frames_sha256": "1ff581402c98e014295482fa5924b14e70234edcd6d906c1cf4a85fad84c81a5",
+          "peak_allocated_bytes": null,
+          "process_peak_rss_bytes": 1365868544,
+          "residency": "all_resident",
+          "samples_sha256": "78e0ec69b32e0602976c0c4a99bbb8353db20a88d4c2cde25b1104c15243aa68",
+          "session_nonce": "d873067b248760336336b15cdadc9bd0",
+          "skipped": {
+            "ultralight_vm_unet": "Official fused selective scan requires CUDA"
+          },
+          "started_utc": "2026-12-21T07:12:16.572136+00:00",
+          "summary_sha256": "bf01c1dbacdcb56590b63bcf68a759023f6746cd2182810a15c3fc38804e2a87",
+          "timing_sha256": "f9a38bb86f768e157dbb9106de70067b06c37cf531a072791642e95b9383efa4"
+        }
+      ]
+    },
+    "cpu_fp32_t4": {
+      "choices": {
+        "inference_mean": "lraspp_mobilenet_v3",
+        "pipeline_p95": null
+      },
+      "daily": [
+        {
+          "egeunet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 41.059173244,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 40.2693725,
+              "p95_ms": 43.5671577,
+              "p95_pass": false,
+              "p99_ms": 58.16121967
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 56.585036927000004,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 54.7128715,
+              "p95_ms": 71.9035042,
+              "p95_pass": false,
+              "p99_ms": 85.74593021
+            }
+          },
+          "lraspp_mobilenet_v3": {
+            "inference": {
+              "fraction_on_time": 0.943,
+              "mean_ms": 30.934402386,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 943,
+              "p50_ms": 30.1592175,
+              "p95_ms": 33.7311365,
+              "p95_pass": false,
+              "p99_ms": 49.27662065
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 46.770320423,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 44.805777,
+              "p95_ms": 58.2108549,
+              "p95_pass": false,
+              "p99_ms": 75.38702638
+            }
+          },
+          "pranet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 226.767518456,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 223.0460195,
+              "p95_ms": 242.01490944999998,
+              "p95_pass": false,
+              "p99_ms": 342.41210372
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 243.631609828,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 238.3466565,
+              "p95_ms": 268.59183695,
+              "p95_pass": false,
+              "p99_ms": 355.67073228
+            }
+          },
+          "unet_reference": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 958.376080802,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 951.0829865,
+              "p95_ms": 1015.8224203,
+              "p95_pass": false,
+              "p99_ms": 1035.04990728
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 978.593681235,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 972.6560595,
+              "p95_ms": 1036.987529,
+              "p95_pass": false,
+              "p99_ms": 1066.59629408
+            }
+          },
+          "unext": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 38.632116656,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 38.0405595,
+              "p95_ms": 41.8850598,
+              "p95_pass": false,
+              "p99_ms": 52.31384614
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 54.461864303999995,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 52.6945395,
+              "p95_ms": 70.293024,
+              "p95_pass": false,
+              "p99_ms": 83.66533369
+            }
+          }
+        },
+        {
+          "egeunet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 37.218140439,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 36.6587355,
+              "p95_ms": 39.5032405,
+              "p95_pass": false,
+              "p99_ms": 46.127433530000005
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 52.902724991999996,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 50.888377,
+              "p95_ms": 73.58625975,
+              "p95_pass": false,
+              "p99_ms": 87.74977131
+            }
+          },
+          "lraspp_mobilenet_v3": {
+            "inference": {
+              "fraction_on_time": 0.984,
+              "mean_ms": 29.171963590999997,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 984,
+              "p50_ms": 28.5716995,
+              "p95_ms": 30.96818175,
+              "p95_pass": true,
+              "p99_ms": 43.36256867
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 44.199762240000005,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 42.6689195,
+              "p95_ms": 49.97164515,
+              "p95_pass": false,
+              "p99_ms": 73.90307454
+            }
+          },
+          "pranet": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 198.923515718,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 196.209635,
+              "p95_ms": 210.36809745,
+              "p95_pass": false,
+              "p99_ms": 297.15232063999997
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 211.769872142,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 208.447925,
+              "p95_ms": 235.25212119999998,
+              "p95_pass": false,
+              "p99_ms": 301.54082831
+            }
+          },
+          "unet_reference": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 734.816577843,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 729.491109,
+              "p95_ms": 791.264511,
+              "p95_pass": false,
+              "p99_ms": 808.9821779299999
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 750.468277528,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 744.386254,
+              "p95_ms": 806.9914401,
+              "p95_pass": false,
+              "p99_ms": 829.37843825
+            }
+          },
+          "unext": {
+            "inference": {
+              "fraction_on_time": 0.94,
+              "mean_ms": 31.590894137,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 940,
+              "p50_ms": 30.8586085,
+              "p95_ms": 33.691843,
+              "p95_pass": false,
+              "p99_ms": 47.08624153
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 46.700280629,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 44.9452325,
+              "p95_ms": 61.69074575,
+              "p95_pass": false,
+              "p99_ms": 76.83867693
+            }
+          }
+        }
+      ],
+      "eligible": {
+        "inference_mean": [
+          "lraspp_mobilenet_v3"
+        ],
+        "pipeline_p95": []
+      },
+      "sessions": [
+        {
+          "environment": {
+            "affinity_count": 4,
+            "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+            "cpu_max": "400000 100000",
+            "cuda": null,
+            "cudnn": null,
+            "gpu": null,
+            "gpu_bytes": null,
+            "interop_threads": 1,
+            "logical_cpus": 4,
+            "machine": "x86_64",
+            "numpy": "2.1.3",
+            "pillow": "13.0.0",
+            "python": "3.13.18",
+            "system": "Linux",
+            "threads": 4,
+            "timer_resolution_s": 1e-09,
+            "torch": "2.11.0+cpu"
+          },
+          "finished_utc": "2026-12-19T21:09:02.336677+00:00",
+          "frames_sha256": "1ff581402c98e014295482fa5924b14e70234edcd6d906c1cf4a85fad84c81a5",
+          "peak_allocated_bytes": null,
+          "process_peak_rss_bytes": 1369554944,
+          "residency": "all_resident",
+          "samples_sha256": "4b9b2fe3df2f3d6f8b3544e1d588fee5c225fb0fef33e19e62ea8ce6abfbe25b",
+          "session_nonce": "ab33545f69dd49f560d52580d431a521",
+          "skipped": {
+            "ultralight_vm_unet": "Official fused selective scan requires CUDA"
+          },
+          "started_utc": "2026-12-19T20:22:11.831702+00:00",
+          "summary_sha256": "878c3f535e324e0447fd08018e4f7adfb7d44d8e1ef62e5bba2b32ae8197bbcb",
+          "timing_sha256": "f9a38bb86f768e157dbb9106de70067b06c37cf531a072791642e95b9383efa4"
+        },
+        {
+          "environment": {
+            "affinity_count": 4,
+            "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+            "cpu_max": "400000 100000",
+            "cuda": null,
+            "cudnn": null,
+            "gpu": null,
+            "gpu_bytes": null,
+            "interop_threads": 1,
+            "logical_cpus": 4,
+            "machine": "x86_64",
+            "numpy": "2.1.3",
+            "pillow": "13.0.0",
+            "python": "3.13.18",
+            "system": "Linux",
+            "threads": 4,
+            "timer_resolution_s": 1e-09,
+            "torch": "2.11.0+cpu"
+          },
+          "finished_utc": "2026-12-21T08:28:56.484723+00:00",
+          "frames_sha256": "1ff581402c98e014295482fa5924b14e70234edcd6d906c1cf4a85fad84c81a5",
+          "peak_allocated_bytes": null,
+          "process_peak_rss_bytes": 1362477056,
+          "residency": "all_resident",
+          "samples_sha256": "c80c0a7d358d68a80e196fc9ed12e49ec518244113f131fcf1b2f608460c3129",
+          "session_nonce": "58aee5d7157970cfee4239fd8c1f7e5e",
+          "skipped": {
+            "ultralight_vm_unet": "Official fused selective scan requires CUDA"
+          },
+          "started_utc": "2026-12-21T07:51:34.900393+00:00",
+          "summary_sha256": "f48502c50ad1e6455f4d076aaba3d9d63fc10864c80cff2feb50810e70906868",
+          "timing_sha256": "f9a38bb86f768e157dbb9106de70067b06c37cf531a072791642e95b9383efa4"
+        }
+      ]
+    },
+    "cuda_fp32": {
+      "choices": {
+        "inference_mean": "lraspp_mobilenet_v3",
+        "pipeline_p95": "lraspp_mobilenet_v3"
+      },
+      "daily": [
+        {
+          "egeunet": {
+            "inference": {
+              "fraction_on_time": 1.0,
+              "mean_ms": 13.941479498,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 1000,
+              "p50_ms": 13.7329735,
+              "p95_ms": 15.0526315,
+              "p95_pass": true,
+              "p99_ms": 18.56970589
+            },
+            "pipeline": {
+              "fraction_on_time": 0.956,
+              "mean_ms": 23.662318404,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 956,
+              "p50_ms": 22.536712,
+              "p95_ms": 29.555196149999997,
+              "p95_pass": true,
+              "p99_ms": 45.64582153
+            }
+          },
+          "lraspp_mobilenet_v3": {
+            "inference": {
+              "fraction_on_time": 1.0,
+              "mean_ms": 6.041689284,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 1000,
+              "p50_ms": 5.9561715,
+              "p95_ms": 6.670019099999999,
+              "p95_pass": true,
+              "p99_ms": 7.21251362
+            },
+            "pipeline": {
+              "fraction_on_time": 0.965,
+              "mean_ms": 15.859425903,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 965,
+              "p50_ms": 14.804953,
+              "p95_ms": 20.18835275,
+              "p95_pass": true,
+              "p99_ms": 38.6913323
+            }
+          },
+          "pranet": {
+            "inference": {
+              "fraction_on_time": 0.999,
+              "mean_ms": 18.998955796999997,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 999,
+              "p50_ms": 18.761261,
+              "p95_ms": 20.52437895,
+              "p95_pass": true,
+              "p99_ms": 22.11592331
+            },
+            "pipeline": {
+              "fraction_on_time": 0.948,
+              "mean_ms": 28.499584768,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 948,
+              "p50_ms": 27.327931,
+              "p95_ms": 33.81825425,
+              "p95_pass": false,
+              "p99_ms": 50.95130786
+            }
+          },
+          "ultralight_vm_unet": {
+            "inference": {
+              "fraction_on_time": 1.0,
+              "mean_ms": 17.082955015,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 1000,
+              "p50_ms": 16.922186,
+              "p95_ms": 18.4139362,
+              "p95_pass": true,
+              "p99_ms": 19.49662275
+            },
+            "pipeline": {
+              "fraction_on_time": 0.954,
+              "mean_ms": 27.12845381,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 954,
+              "p50_ms": 25.970516,
+              "p95_ms": 31.2041983,
+              "p95_pass": true,
+              "p99_ms": 50.794835979999995
+            }
+          },
+          "unet_reference": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 63.524511532,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 63.540221,
+              "p95_ms": 65.92822129999999,
+              "p95_pass": false,
+              "p99_ms": 66.6631161
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 69.679715356,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 68.8922495,
+              "p95_ms": 73.78495345,
+              "p95_pass": false,
+              "p99_ms": 89.90295087
+            }
+          },
+          "unext": {
+            "inference": {
+              "fraction_on_time": 1.0,
+              "mean_ms": 4.369350856,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 1000,
+              "p50_ms": 4.28504,
+              "p95_ms": 4.8601277000000005,
+              "p95_pass": true,
+              "p99_ms": 6.00570458
+            },
+            "pipeline": {
+              "fraction_on_time": 0.968,
+              "mean_ms": 14.340923053,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 968,
+              "p50_ms": 13.279524,
+              "p95_ms": 17.877839050000002,
+              "p95_pass": true,
+              "p99_ms": 37.335292009999996
+            }
+          }
+        },
+        {
+          "egeunet": {
+            "inference": {
+              "fraction_on_time": 1.0,
+              "mean_ms": 13.312874047000001,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 1000,
+              "p50_ms": 13.1777475,
+              "p95_ms": 14.1112725,
+              "p95_pass": true,
+              "p99_ms": 15.18885289
+            },
+            "pipeline": {
+              "fraction_on_time": 0.959,
+              "mean_ms": 22.9017246,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 959,
+              "p50_ms": 21.867726,
+              "p95_ms": 26.07075435,
+              "p95_pass": true,
+              "p99_ms": 45.06920096
+            }
+          },
+          "lraspp_mobilenet_v3": {
+            "inference": {
+              "fraction_on_time": 1.0,
+              "mean_ms": 5.751692353,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 1000,
+              "p50_ms": 5.67865,
+              "p95_ms": 6.205665450000001,
+              "p95_pass": true,
+              "p99_ms": 6.7583008200000005
+            },
+            "pipeline": {
+              "fraction_on_time": 0.968,
+              "mean_ms": 15.322667217,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 968,
+              "p50_ms": 14.294059,
+              "p95_ms": 19.15010795,
+              "p95_pass": true,
+              "p99_ms": 37.02413592
+            }
+          },
+          "pranet": {
+            "inference": {
+              "fraction_on_time": 1.0,
+              "mean_ms": 18.104918696,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 1000,
+              "p50_ms": 17.8944345,
+              "p95_ms": 19.22608435,
+              "p95_pass": true,
+              "p99_ms": 21.45720396
+            },
+            "pipeline": {
+              "fraction_on_time": 0.947,
+              "mean_ms": 27.611717193999997,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 947,
+              "p50_ms": 26.405385,
+              "p95_ms": 35.0367296,
+              "p95_pass": false,
+              "p99_ms": 49.53173344
+            }
+          },
+          "ultralight_vm_unet": {
+            "inference": {
+              "fraction_on_time": 1.0,
+              "mean_ms": 16.219997,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 1000,
+              "p50_ms": 16.0878925,
+              "p95_ms": 16.9233104,
+              "p95_pass": true,
+              "p99_ms": 18.225292760000002
+            },
+            "pipeline": {
+              "fraction_on_time": 0.951,
+              "mean_ms": 25.867298932999997,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 951,
+              "p50_ms": 24.740034,
+              "p95_ms": 31.43267235,
+              "p95_pass": true,
+              "p99_ms": 47.79852047
+            }
+          },
+          "unet_reference": {
+            "inference": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 61.193783186,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 61.4570945,
+              "p95_ms": 66.3710951,
+              "p95_pass": false,
+              "p99_ms": 67.40396018000001
+            },
+            "pipeline": {
+              "fraction_on_time": 0.0,
+              "mean_ms": 67.051208386,
+              "mean_pass": false,
+              "n": 1000,
+              "on_time": 0,
+              "p50_ms": 66.7008445,
+              "p95_ms": 73.41246770000001,
+              "p95_pass": false,
+              "p99_ms": 87.99569634999999
+            }
+          },
+          "unext": {
+            "inference": {
+              "fraction_on_time": 1.0,
+              "mean_ms": 4.337434017,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 1000,
+              "p50_ms": 4.2773995,
+              "p95_ms": 4.9065624,
+              "p95_pass": true,
+              "p99_ms": 5.81682668
+            },
+            "pipeline": {
+              "fraction_on_time": 0.97,
+              "mean_ms": 13.794800062,
+              "mean_pass": true,
+              "n": 1000,
+              "on_time": 970,
+              "p50_ms": 12.8630295,
+              "p95_ms": 17.128857449999998,
+              "p95_pass": true,
+              "p99_ms": 35.615965530000004
+            }
+          }
+        }
+      ],
+      "eligible": {
+        "inference_mean": [
+          "lraspp_mobilenet_v3",
+          "unext",
+          "egeunet",
+          "pranet",
+          "ultralight_vm_unet"
+        ],
+        "pipeline_p95": [
+          "lraspp_mobilenet_v3",
+          "unext",
+          "egeunet",
+          "ultralight_vm_unet"
+        ]
+      },
+      "sessions": [
+        {
+          "environment": {
+            "affinity_count": 4,
+            "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+            "cpu_max": "400000 100000",
+            "cuda": "13.0",
+            "cudnn": 92700,
+            "gpu": "Tesla T4",
+            "gpu_bytes": 15636037632,
+            "interop_threads": 1,
+            "logical_cpus": 4,
+            "machine": "x86_64",
+            "numpy": "2.1.3",
+            "pillow": "13.0.0",
+            "python": "3.13.16",
+            "system": "Linux",
+            "threads": 1,
+            "timer_resolution_s": 1e-09,
+            "torch": "2.10.0+cu130"
+          },
+          "finished_utc": "2026-12-19T18:37:14.282342+00:00",
+          "frames_sha256": "1ff581402c98e014295482fa5924b14e70234edcd6d906c1cf4a85fad84c81a5",
+          "peak_allocated_bytes": 473960448,
+          "process_peak_rss_bytes": 2594230272,
+          "residency": "all_resident",
+          "samples_sha256": "ead7d19c57b2f4e1657a9291d6a4ae035cd58985d1e5fc27a367de52b5c2c937",
+          "session_nonce": "21037478e44ccb213f7126a58ca1166d",
+          "skipped": {},
+          "started_utc": "2026-12-19T18:31:52.601310+00:00",
+          "summary_sha256": "f01513977a99d43f4480b970c04bc2b41a35fb3b37662a785af2309514f59767",
+          "timing_sha256": "f9a38bb86f768e157dbb9106de70067b06c37cf531a072791642e95b9383efa4"
+        },
+        {
+          "environment": {
+            "affinity_count": 4,
+            "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+            "cpu_max": "400000 100000",
+            "cuda": "13.0",
+            "cudnn": 92700,
+            "gpu": "Tesla T4",
+            "gpu_bytes": 15636037632,
+            "interop_threads": 1,
+            "logical_cpus": 4,
+            "machine": "x86_64",
+            "numpy": "2.1.3",
+            "pillow": "13.0.0",
+            "python": "3.13.16",
+            "system": "Linux",
+            "threads": 1,
+            "timer_resolution_s": 1e-09,
+            "torch": "2.10.0+cu130"
+          },
+          "finished_utc": "2026-12-21T06:11:22.976811+00:00",
+          "frames_sha256": "1ff581402c98e014295482fa5924b14e70234edcd6d906c1cf4a85fad84c81a5",
+          "peak_allocated_bytes": 473894912,
+          "process_peak_rss_bytes": 2830442496,
+          "residency": "all_resident",
+          "samples_sha256": "11574d2f1b5d71631761b8c65d955fa876bd0c17149815cdc19d889f81cd4e08",
+          "session_nonce": "597d8381999dbe2f41194453f8d31e7c",
+          "skipped": {},
+          "started_utc": "2026-12-21T06:06:13.806024+00:00",
+          "summary_sha256": "3125116502d42f559dc7a365e57ec82632e96c44000ad52deb640b872f1fcb7c",
+          "timing_sha256": "f9a38bb86f768e157dbb9106de70067b06c37cf531a072791642e95b9383efa4"
+        }
+      ]
+    }
+  },
+  "tie_order": [
+    "unet_reference",
+    "lraspp_mobilenet_v3",
+    "unext",
+    "egeunet",
+    "pranet",
+    "ultralight_vm_unet"
+  ],
+  "validation_sha256": "ea4848ef99e717cb05e61dca10029d1ca5396ed43460d0d6bd519100fc921fce"
+}

@@ -1,0 +1,9 @@
+target,rule,calibration_metric,eligible_count,choice,outcome,success,infeasible_day3,no_sustained_fit,sustained_choice,day1_inference_mean_ms,day1_pipeline_p95_ms,day1_fraction_on_time,day2_inference_mean_ms,day2_pipeline_p95_ms,day2_fraction_on_time,day3_inference_mean_ms,day3_pipeline_p95_ms,day3_fraction_on_time,pooled_inference_mean_ms,pooled_pipeline_p95_ms,pooled_fraction_on_time
+Tesla T4,A,pipeline_p95,4,LR-ASPP MobileNetV3,success,True,False,False,True,6.041689284,20.18835275,0.965,5.751692353,19.15010795,0.968,5.861801063,18.7206589,0.97,5.8850609,19.2000238,0.9676666666666667
+Tesla T4,B,inference_mean,5,LR-ASPP MobileNetV3,success,True,False,False,True,6.041689284,20.18835275,0.965,5.751692353,19.15010795,0.968,5.861801063,18.7206589,0.97,5.8850609,19.2000238,0.9676666666666667
+CPU × 1,A,pipeline_p95,0,,abstention,False,True,True,,,,,,,,,,,,,
+CPU × 1,B,inference_mean,0,,abstention,False,True,True,,,,,,,,,,,,,
+CPU × 2,A,pipeline_p95,0,,abstention,False,True,True,,,,,,,,,,,,,
+CPU × 2,B,inference_mean,1,LR-ASPP MobileNetV3,miss,False,True,True,False,29.779655552999998,48.01530985,0.0,28.381557092,45.8697365,0.0,29.211989035,46.7921385,0.0,29.124400559999998,47.100843,0.0
+CPU × 4,A,pipeline_p95,0,,abstention,False,True,True,,,,,,,,,,,,,
+CPU × 4,B,inference_mean,1,LR-ASPP MobileNetV3,miss,False,True,True,False,30.934402386,58.2108549,0.0,29.171963590999997,49.97164515,0.0,29.97640651,66.63247215,0.0,30.027590829,62.805114200000006,0.0
